@@ -1,2 +1,79 @@
-# Vendor--Sales--Analysis
-End-to-end vendor sales analysis using Python, SQL, and Power BI to uncover sales, profitability, pricing, and inventory insights.
+# Vendor Sales Analysis
+
+## Project Overview
+
+This project analyzes vendor sales, purchasing, profitability, pricing, and inventory performance to identify business insights and opportunities for improving operational efficiency and profitability.
+
+## Business Objectives
+
+The analysis aims to:
+
+- Identify top vendors by sales and purchase contribution
+- Identify brands with low sales but high profit margins
+- Analyze the impact of bulk purchasing on unit costs
+- Identify vendors with low inventory turnover
+- Examine relationships between sales, purchases, pricing, and profitability
+- Statistically validate differences in profit margins between vendor groups
+- Provide actionable business recommendations
+
+## Data Preparation
+
+The project initially consisted of seven separate tables containing purchase, sales, pricing, vendor invoice, beginning inventory, and ending inventory information.
+
+Relevant tables and fields were identified and combined into a consolidated dataset. The dataset was then cleaned by addressing inconsistencies, validating data types, and removing irrelevant or problematic records.
+
+The final dataset was prepared for exploratory data analysis and further statistical and business analysis.
+
+## Tools & Technologies
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- SQL
+- Power BI
+- Excel
+- Jupyter Notebook
+
+## Analysis Performed
+
+### Exploratory Data Analysis
+- Summary statistics
+- Distribution analysis
+- Outlier identification
+- Correlation analysis
+
+### Business Analysis
+- Vendor sales and purchase contribution
+- Brand profitability
+- Bulk purchasing analysis
+- Inventory turnover
+- Unsold inventory capital
+- Profit margin comparison
+- Statistical hypothesis testing
+
+## Key Findings
+
+- The top 10 vendors contribute 65.69% of total purchases.
+- 198 brands were identified as having lower sales but higher profit margins.
+- Large orders have approximately 72% lower unit costs, with a unit cost of $10.78.
+- Total unsold inventory capital is approximately $2.71M.
+- Low-performing vendors maintain higher average profit margins than top-performing vendors.
+- Statistical testing indicates a significant difference in profit margins between the two vendor groups.
+
+## Recommendations
+
+- Re-evaluate pricing for low-sales, high-margin brands.
+- Diversify vendor partnerships to reduce supply-chain dependency.
+- Leverage bulk purchasing while maintaining effective inventory management.
+- Optimize slow-moving inventory.
+- Enhance marketing and distribution strategies for low-performing vendors.
+
+## Project Files
+
+- `notebooks/` – Python analysis and EDA
+- `sql/` – SQL queries used for data preparation and analysis
+- `powerbi/` – Power BI dashboard
+- `report/` – Final project report
+- `outputs/` – Charts and analysis outputs
