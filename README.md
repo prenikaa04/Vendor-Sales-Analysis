@@ -16,9 +16,15 @@ The analysis aims to:
 - Statistically validate differences in profit margins between vendor groups
 - Provide actionable business recommendations
 
-## Data Preparation
 
+
+### Data Ingestion
+Ingested the source data into a structured SQLite database using Python.
+
+### Data Preparation
 The project initially consisted of seven separate tables containing purchase, sales, pricing, vendor invoice, beginning inventory, and ending inventory information.
+
+Cleaned and merged multiple source tables into a consolidated vendor sales DataFrame using reusable Python functions, with logging implemented throughout the process.
 
 Relevant tables and fields were identified and combined into a consolidated dataset. The dataset was then cleaned by addressing inconsistencies, validating data types, and removing irrelevant or problematic records.
 
