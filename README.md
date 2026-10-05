@@ -77,8 +77,9 @@ The final dataset was prepared for exploratory data analysis and further statist
 
 ## Project Files
 
-- `notebooks/` – Python analysis and EDA
-- `sql/` – SQL queries used for data preparation and analysis
-- `powerbi/` – Power BI dashboard
-- `report/` – Final project report
-- `outputs/` – Charts and analysis outputs
+- `ingestion_script.ipynb` – Data ingestion and initial data loading workflow.
+- `get_vendor_sales.py` – Data cleaning, transformation, and merging of source tables into the consolidated vendor sales dataset.
+- `vendor_data_cleaning.ipynb` – Data cleaning and preparation.
+- `vendor_data_analysis.ipynb` – Exploratory data analysis, statistical analysis, and business insights.
+- `vendor_sales.csv` – Consolidated dataset used for analysis.
+- `Vendor Sales & Performance Analysis Report.pdf` – Final project report containing key findings, insights, and recommendations.
