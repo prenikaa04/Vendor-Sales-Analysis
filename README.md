@@ -17,9 +17,8 @@ The analysis aims to:
 - Provide actionable business recommendations
 
 
-
 ### Data Ingestion
-Ingested the source data into a structured SQLite database using Python.
+Designed a structured ingestion workflow to load source data into SQLite and establish a consistent data foundation for subsequent transformation and analysis.
 
 ### Data Preparation
 The project initially consisted of seven separate tables containing purchase, sales, pricing, vendor invoice, beginning inventory, and ending inventory information.
