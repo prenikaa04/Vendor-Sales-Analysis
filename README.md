@@ -82,4 +82,5 @@ The final dataset was prepared for exploratory data analysis and further statist
 - `vendor_data_cleaning.ipynb` – Data cleaning and preparation.
 - `vendor_data_analysis.ipynb` – Exploratory data analysis, statistical analysis, and business insights.
 - `vendor_sales.csv` – Consolidated dataset used for analysis.
+- `Vendor Performance Dashboard.pbix` – Interactive Power BI dashboard for vendor performance analysis.
 - `Vendor Sales & Performance Analysis Report.pdf` – Final project report containing key findings, insights, and recommendations.
